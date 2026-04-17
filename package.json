@@ -1,0 +1,12 @@
+{
+  "name": "antifrod",
+  "version": "1.0.0",
+  "description": "Deterministic fraud rule engine — first layer of anti-fraud system",
+  "type": "module",
+  "scripts": {
+    "test": "node --test src/checker.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
